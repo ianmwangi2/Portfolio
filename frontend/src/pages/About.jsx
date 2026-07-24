@@ -29,7 +29,7 @@ const About = () => {
         
         <div className={styles.textColumn}>
           <p className={styles.paragraph}>
-            I'm a full-stack developer and <span className={styles.purpleHighlight}>a coder</span> who
+            I'm a full-stack developer and <span className={styles.purpleHighlight}>an idealist</span> who
             transforms ideas into beautiful and functional digital experiences. I believe code should
             not only work flawlessly but also feel amazing to use.
           </p>

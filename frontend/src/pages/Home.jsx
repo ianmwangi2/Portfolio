@@ -16,7 +16,7 @@ const Home = () => {
         </h1>
         
         <p className={`${styles.subtitle} delay-100 animate-fade-in-up`}>
-          A <span className={styles.cyanText}>vibe coder</span> who transforms ideas into <span className={styles.magicText}> beautiful</span> and
+          An <span className={styles.cyanText}>idealist</span> who transforms ideas into <span className={styles.magicText}> beautiful</span> and
           <span className={styles.pinkText}> functional</span> digital experiences.
         </p>
         
