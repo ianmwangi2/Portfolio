@@ -82,6 +82,9 @@ const Projects = () => {
         {filteredProjects.map(project => (
           <div key={project.id} className={`card-glass ${styles.projectCard}`}>
             <div className={styles.cardImageArea}>
+              {project.image_url && (
+                <img src={project.image_url} alt={project.title} className={styles.cardImage} />
+              )}
               {project.featured && (
                 <div className={styles.featuredBadge}>
                   <Star size={12} className={styles.starIcon} fill="currentColor" /> Featured
