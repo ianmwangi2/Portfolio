@@ -34,9 +34,6 @@ const Home = () => {
           <Link to="/contact" className={styles.secondaryBtn}>
             Let's Talk
           </Link>
-          <a href="/resume.pdf" download className={styles.secondaryBtn}>
-            Download CV
-          </a>
         </div>
       </header>
 
